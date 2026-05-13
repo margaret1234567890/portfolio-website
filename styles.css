@@ -1,0 +1,339 @@
+:root {
+  --bg: #f4efe6;
+  --surface: #e9f8fb;
+  --surface-2: #d8f1f6;
+  --text: #12343d;
+  --muted: #2f5964;
+  --accent: #2f8fa4;
+  --accent-dark: #236f80;
+  --line: #9fd1dc;
+  --radius: 1rem;
+  --shadow: 0 14px 35px rgba(17, 74, 86, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 10% 10%, #e9fbff 0, transparent 42%),
+    radial-gradient(circle at 85% 22%, #b7e3ec 0, transparent 28%),
+    linear-gradient(160deg, #c6eef5 0%, #bde7ef 100%);
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.15;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+.hero {
+  padding: 1.5rem 1.2rem 3.5rem;
+}
+
+.site-nav {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 0.1rem;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+  border-color: var(--accent);
+}
+
+.hero-content {
+  max-width: 1080px;
+  margin: 4rem auto 0;
+  background: color-mix(in oklab, var(--surface) 90%, white 10%);
+  border: 1px solid var(--line);
+  border-radius: 1.3rem;
+  box-shadow: var(--shadow);
+  padding: clamp(1.2rem, 3.6vw, 3rem);
+}
+
+.hero-layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 0.83rem;
+  letter-spacing: 0.08em;
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+
+h1 {
+  margin-top: 0.8rem;
+  font-family: "IBM Plex Serif", Georgia, serif;
+  font-size: clamp(2rem, 6vw, 4rem);
+  max-width: 16ch;
+}
+
+.intro {
+  margin-top: 1.2rem;
+  color: var(--muted);
+  max-width: 65ch;
+}
+
+.hero-actions {
+  margin-top: 2rem;
+  display: flex;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.profile-wrap {
+  flex-shrink: 0;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  padding: 0.35rem;
+  background: linear-gradient(140deg, #2f8fa4 0%, #93d1de 100%);
+  box-shadow: var(--shadow);
+}
+
+.profile-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #effcff;
+  display: block;
+}
+
+.button {
+  display: inline-block;
+  text-decoration: none;
+  padding: 0.72rem 1rem;
+  border-radius: 999px;
+  font-weight: 600;
+  border: 2px solid transparent;
+}
+
+.button-primary {
+  background: var(--accent);
+  color: #effcff;
+}
+
+.button-primary:hover,
+.button-primary:focus-visible {
+  background: #267c8e;
+}
+
+.button-secondary {
+  border-color: var(--accent-dark);
+}
+
+.button-secondary:hover,
+.button-secondary:focus-visible {
+  background: color-mix(in oklab, var(--surface-2) 75%, white 25%);
+}
+
+.github-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.github-button svg {
+  width: 1.05rem;
+  height: 1.05rem;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.section {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 1.2rem 3.5rem;
+}
+
+.section-heading {
+  margin-bottom: 1rem;
+}
+
+.section-label {
+  color: var(--accent-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-family: "IBM Plex Serif", Georgia, serif;
+  font-size: clamp(1.7rem, 3.8vw, 2.5rem);
+  margin-top: 0.35rem;
+}
+
+.project-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.project-card {
+  background: linear-gradient(165deg, #eefbfe 0%, #d9f1f6 100%);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.15rem;
+  box-shadow: var(--shadow);
+}
+
+.project-card h3 {
+  font-size: 1.2rem;
+}
+
+.project-card p {
+  margin-top: 0.65rem;
+  color: var(--muted);
+}
+
+.tag-list {
+  list-style: none;
+  margin: 0.95rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.tag-list li {
+  font-size: 0.8rem;
+  border: 1px solid var(--line);
+  background: color-mix(in oklab, white 55%, var(--surface-2) 45%);
+  border-radius: 999px;
+  padding: 0.25rem 0.62rem;
+}
+
+.section-note {
+  margin-top: 1rem;
+  color: var(--muted);
+}
+
+.section-note a {
+  text-decoration-thickness: 2px;
+}
+
+.github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.github-link svg {
+  width: 1rem;
+  height: 1rem;
+  fill: currentColor;
+  transform: translateY(1px);
+  flex-shrink: 0;
+}
+
+.about p {
+  max-width: 74ch;
+  color: var(--muted);
+  margin-top: 0.8rem;
+}
+
+.contact {
+  text-align: center;
+  border-top: 1px solid var(--line);
+  padding-top: 2.2rem;
+  padding-bottom: 3.2rem;
+}
+
+.contact p {
+  margin-top: 0.75rem;
+  color: var(--muted);
+}
+
+.back-to-top {
+  display: inline-block;
+  margin-top: 1.3rem;
+  text-decoration: none;
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+
+.back-to-top:hover,
+.back-to-top:focus-visible {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .site-nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-layout {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+  }
+
+  .profile-wrap {
+    width: 140px;
+    height: 140px;
+  }
+
+  .hero-content {
+    margin-top: 2.4rem;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    max-width: 100%;
+  }
+}
